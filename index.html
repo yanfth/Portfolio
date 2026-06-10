@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PORTFOLIO 2025 — Content Creator</title>
+    <title>Portofolio Alfian</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link
         href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;700;800&display=swap"
@@ -1006,43 +1006,29 @@
 
         .project-thumb {
             position: relative;
+            width: 100%;
+            height: 240px;
             overflow: hidden;
-            width: 100%;
-            /* atau sesuaikan dengan layout */
-            height: 250px;
-            /* atau sesuaikan */
-        }
-
-        .project-thumb img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            /* Agar gambar proporsional memenuhi area */
-            display: block;
+            background: #0d0820;
+            /* fallback kalau gambar belum ada */
         }
 
         .project-card:nth-child(1) .project-thumb {
             height: 380px;
         }
 
-        .project-thumb {
-            height: 240px;
-        }
-
-        .project-thumb-inner {
+        .project-thumb img {
             width: 100%;
             height: 100%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-family: var(--font-display);
-            font-size: 5rem;
-            letter-spacing: 0.1em;
-            opacity: 0.15;
+            object-fit: cover;
+            object-position: center;
+            display: block;
+            transition: transform 0.4s ease;
         }
 
-        .project-card:nth-child(1) .project-thumb-inner {
-            font-size: 8rem;
+        .project-card:hover .project-thumb img {
+            transform: scale(1.04);
+            /* efek zoom halus saat hover */
         }
 
         .project-thumb::after {
@@ -1050,6 +1036,7 @@
             position: absolute;
             inset: 0;
             background: linear-gradient(to top, rgba(6, 8, 16, 0.95) 0%, rgba(6, 8, 16, 0.3) 60%, transparent 100%);
+            pointer-events: none;
         }
 
         .project-gradient-1 {
@@ -1557,7 +1544,7 @@
                 <div class="hero-photo-card">
                     <div class="hero-photo-inner">
                         <!-- Replace src with your actual photo -->
-                        <img src="./ProfilePicture.jpeg"
+                        <img src="./img/ProfilePicture.jpeg"
                             style="width:100%;height:100%;object-fit:cover;object-position:top">
                         <!-- Placeholder silhouette -->
                         <svg class="hero-photo-svg" viewBox="0 0 200 320" fill="none"
@@ -1597,7 +1584,8 @@
         <div class="about-grid">
             <div class="about-photo-wrap reveal">
                 <div class="about-photo">
-                    <img src="Desc.jpeg" style="width:100%;height:100%;object-fit:cover;object-position:top">
+                    <img src="./img/IMG-20241113-WA0118.jpg"
+                        style="width:100%;height:100%;object-fit:cover;object-position:top">
                     <div class="about-photo-placeholder">
                         <!-- Silhouette placeholder -->
                         <svg class="photo-svg" viewBox="0 0 200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -1644,16 +1632,6 @@
                             Internasional Semen Indonesia<br><span style="color:var(--neon-cyan)">S1
                                 Informatika</span><br>2024 — Sekarang</p>
                     </div>
-                    <div>
-                        <p class="skills-label">Experience</p>
-                        <p style="font-size:0.82rem;line-height:1.7;color:rgba(232,234,240,0.6)">Graphic
-                            Designer<br><span style="color:var(--neon-cyan)">Freelance</span><br>2022 — Sekarang</p>
-                    </div>
-                    <div>
-                        <p class="skills-label">Experience</p>
-                        <p style="font-size:0.82rem;line-height:1.7;color:rgba(232,234,240,0.6)">CGV Cinemas<br><span
-                                style="color:var(--neon-cyan)">Cleaning Service</span><br>2025 — Sekarang</p>
-                    </div>
                 </div>
 
                 <div class="about-stats" style="margin-top:30px">
@@ -1690,14 +1668,15 @@
         </div>
 
         <div class="projects-grid">
-            <!-- Featured -->
+            <!-- Featured — Card 1 (full width) -->
             <div class="project-card glass-heavy reveal">
                 <div class="project-thumb project-gradient-1">
-                    <img src="Project-1.jpg" alt="VROOM Car Documentary">
+                    <!-- Ganti src dengan path foto kamu -->
+                    <img src="./img/WhatsApp Image 2026-05-28 at 14.52.23.jpeg" alt="VROOM Car Documentary">
                 </div>
                 <div class="project-info">
-                    <p class="project-cat">✦ Featured Project — Video Production</p>
-                    <h3 class="project-title">VROOM — Car Documentary Series</h3>
+                    <p class="project-cat">✦ Pura Ulun Danu — Photography</p>
+                    <h3 class="project-title">Bedugul ,Kabupaten Tabanan Prov Bali</h3>
                     <p class="project-desc">Serial dokumenter otomotif yang mengeksplorasi dunia modifikasi dan balap
                         jalanan di Indonesia. Shot dan diedit secara mandiri menggunakan Sony FX3.</p>
                     <div class="project-tags">
@@ -1712,7 +1691,8 @@
             <!-- Card 2 -->
             <div class="project-card glass-heavy reveal">
                 <div class="project-thumb project-gradient-2">
-                    <div class="project-thumb-inner">LIBR·C</div>
+                    <!-- Ganti src dengan path foto kamu, atau hapus <img> jika pakai placeholder teks -->
+                    <img src="./img/Project1.png" alt="Library C Brand Identity">
                 </div>
                 <div class="project-info">
                     <p class="project-cat">✦ Branding + Motion</p>
@@ -1728,7 +1708,7 @@
             <!-- Card 3 -->
             <div class="project-card glass-heavy reveal">
                 <div class="project-thumb project-gradient-3">
-                    <div class="project-thumb-inner">NEON</div>
+                    <img src="./img/GanciLkMM.png" alt="Neon Nights Photo Series">
                 </div>
                 <div class="project-info">
                     <p class="project-cat">✦ Photography</p>
@@ -1744,7 +1724,7 @@
             <!-- Card 4 -->
             <div class="project-card glass-heavy reveal">
                 <div class="project-thumb project-gradient-4">
-                    <div class="project-thumb-inner">MUSIC</div>
+                    <img src="./img/Project4.jpeg" alt="Midnight Drive MV">
                 </div>
                 <div class="project-info">
                     <p class="project-cat">✦ Music Video</p>
@@ -1761,7 +1741,7 @@
             <!-- Card 5 -->
             <div class="project-card glass-heavy reveal">
                 <div class="project-thumb project-gradient-5">
-                    <div class="project-thumb-inner">REEL</div>
+                    <img src="./img/Project3.jpeg" alt="Instagram Reels Content Pack">
                 </div>
                 <div class="project-info">
                     <p class="project-cat">✦ Social Media</p>
@@ -1786,33 +1766,31 @@
 
         <div class="exp-grid">
             <div class="exp-card glass-heavy reveal">
-                <p class="exp-period">2024 — PRESENT</p>
-                <h3 class="exp-role">FREELANCE VIDEOGRAPHER</h3>
+                <p class="exp-period">2022 — PRESENT</p>
+                <h3 class="exp-role">FREELANCE GRAPHIC DESIGNER</h3>
                 <p class="exp-company">Self-Employed · Remote</p>
-                <p class="exp-desc">Mengerjakan berbagai project video untuk klien lokal dan nasional, mulai dari
-                    wedding videography, corporate video, hingga konten media sosial. Spesialisasi dalam sinematografi
-                    dan color grading.</p>
+                <p class="exp-desc">Mengerjakan berbagai project Graphic Design untuk klien , mulai dari
+                    Konten Poster, Feed IG , Banner, Flayer, Dan Kebutuhan Graphic Design lainnya.</p>
             </div>
             <div class="exp-card glass-heavy reveal">
-                <p class="exp-period">2023 — 2024</p>
-                <h3 class="exp-role">CONTENT CREATOR</h3>
-                <p class="exp-company">Kartun RailRoad · Freelance</p>
-                <p class="exp-desc">Membuat dan mengelola konten untuk channel YouTube dan Instagram. Bertanggung jawab
-                    atas produksi end-to-end mulai dari ideasi, shooting, hingga editing dan publish.</p>
+                <p class="exp-period">2025 — 2026</p>
+                <h3 class="exp-role">HIMPUNAN MAHASISWA INFORMATIKA</h3>
+                <p class="exp-company">HUMAS· STAFF AHLI</p>
+                <p class="exp-desc">Membangun relasi DI luar kampus untuk Menjalankan Progam Kerja Divisi seperti Study
+                    banding dengan
+                    Himpunan Kampus lain, Expo Campus , Dan roadshow Untuk Mengenalkan Informatika Dan kampus UISI.</p>
             </div>
             <div class="exp-card glass-heavy reveal">
-                <p class="exp-period">2022 — 2023</p>
-                <h3 class="exp-role">PHOTOGRAPHY ASSISTANT</h3>
-                <p class="exp-company">Studio Natural Science · Part-time</p>
-                <p class="exp-desc">Membantu fotografer senior dalam sesi pemotretan produk dan portrait. Belajar teknik
-                    pencahayaan studio dan post-processing menggunakan Lightroom dan Photoshop.</p>
+                <p class="exp-period">2025 — 2026</p>
+                <h3 class="exp-role">Carefast</h3>
+                <p class="exp-company">Cleaning Service · CGV Cinemas</p>
+                <p class="exp-desc">Pekerja Lepas Cleaning Service Di salahsatu bioskop Kota Gresik.</p>
             </div>
             <div class="exp-card glass-heavy reveal">
                 <p class="exp-period">2022</p>
-                <h3 class="exp-role">GRAPHIC DESIGNER INTERN</h3>
-                <p class="exp-company">Digital Agency XYZ · Internship</p>
-                <p class="exp-desc">Magang selama 3 bulan di digital agency. Mengerjakan desain sosial media, banner
-                    digital, dan materi pemasaran untuk berbagai klien industri.</p>
+                <h3 class="exp-role">MEDIA DOCUMENTATION</h3>
+                <p class="exp-company">FadTours · Travel</p>
+                <p class="exp-desc">Pekerja Lepas Media Dokumentasi Di salah satu Travel Terkenal DI kota Gresik.</p>
             </div>
         </div>
     </section>
@@ -1845,11 +1823,11 @@
             <div class="contact-form glass-heavy reveal" style="padding:32px">
                 <div class="form-group">
                     <label class="form-label">Your Name</label>
-                    <input type="text" class="form-input" placeholder="John Doe">
+                    <input type="text" class="form-input" placeholder="Ur Name">
                 </div>
                 <div class="form-group">
                     <label class="form-label">Email Address</label>
-                    <input type="email" class="form-input" placeholder="john@email.com">
+                    <input type="email" class="form-input" placeholder="xxx@gmail.com">
                 </div>
                 <div class="form-group">
                     <label class="form-label">Project Type</label>
@@ -1867,9 +1845,9 @@
 
     <!-- FOOTER -->
     <footer>
-        <div class="footer-logo">YP. 2025</div>
-        <p class="footer-text">© 2025 Yugha Pradana — All Rights Reserved</p>
-        <p class="footer-tag">✦ THANK YOU 2025 ✦</p>
+        <div class="footer-logo">14sfth.</div>
+        <p class="footer-text">©Alfian Fatoni — All Rights Reserved</p>
+        <p class="footer-tag">✦ THANK YOU ✦</p>
     </footer>
 
     <script>
